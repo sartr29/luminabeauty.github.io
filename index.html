@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lumina Beauty Studios</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- BOTÓN MODO OSCURO -->
+
+<button id="darkModeBtn">
+<i class="fas fa-moon"></i>
+</button>
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/573181744658"
+class="whatsapp"
+target="_blank">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+
+<!-- CAMBIA logo.png POR TU LOGO -->
+
+<img src="logo.png" alt="Lumina Beauty Studios">
+
+</div>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+<a href="#nosotras">Nosotras</a>
+<a href="#productos">Productos</a>
+<a href="#detalles">Detalles</a>
+<a href="#promociones">Promociones</a>
+<a href="#opiniones">Opiniones</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section id="inicio" class="hero">
+
+<div class="hero-content">
+
+<h1>Resalta Tu Belleza Natural</h1>
+
+<p>
+Maquillaje premium diseñado para mujeres auténticas,
+elegantes y seguras de sí mismas.
+</p>
+
+<button class="btn">
+    comprar Ahora
+</button>
+
+</section>
+
+<!-- NOSOTRAS -->
+
+<section id="nosotras">
+
+<h2>Conoce a las Fundadoras</h2>
+
+<div class="fundadoras">
+
+<div class="card">
+
+<img src="sara.jpeg" alt="Sara">
+
+<h3>Sara</h3>
+
+<p>
+Cofundadora de Lumina Beauty Studios,
+apasionada por el maquillaje profesional
+y las últimas tendencias de belleza.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="miriam.jpeg" alt="Miriam">
+
+<h3>Miriam</h3>
+
+<p>
+Cofundadora especializada en asesoría
+de imagen y experiencia del cliente.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PRODUCTOS -->
+
+<section id="productos">
+
+<h2>Productos Destacados</h2>
+
+<div class="productos">
+
+<div class="producto">
+
+<img src="labial.jpg" alt="Labial Velvet">
+
+<h3>Labial Velvet</h3>
+
+<p>$25.000</p>
+
+<button onclick="agregarCarrito('Labial Velvet',25000)">
+Agregar al carrito
+</button>
+
+</div>
+
+<div class="producto">
+
+<img src="base1.jpeg" alt="Base Glow">
+
+<h3>Base Glow</h3>
+
+<p>$45.000</p>
+
+<button onclick="agregarCarrito('Base Glow',45000)">
+Agregar al carrito
+</button>
+
+</div>
+
+<div class="producto">
+
+<img src="paleta1.jpeg" alt="Paleta Sunset">
+
+<h3>Paleta Sunset</h3>
+
+<p>$65.000</p>
+
+<button onclick="agregarCarrito('Paleta Sunset',65000)">
+Agregar al carrito
+</button>
+
+</div>
+
+<div class="producto">
+
+<img src="bronce1.jpeg" alt="bronce cool">
+
+<h3>bronce cool</h3>
+
+<p>$20.000</p>
+
+<button onclick="agregarCarrito('bronce cool',20000)">
+Agregar al carrito
+</button>
+
+</div>
+
+<div class="producto">
+
+<img src="ilumina1.jpeg" alt="iluminador gloud">
+
+<h3>iluminador gloud</h3>
+
+<p>$20.000</p>
+
+<button onclick="agregarCarrito('iluminador gloud',20000)">
+Agregar al carrito
+</button>
+
+</div>
+
+<div class="producto">
+
+<img src="brochas1.jpeg" alt="set Brochas">
+
+<h3>set de Brochas</h3>
+
+<p>$56.000</p>
+
+<button onclick="agregarCarrito('set de Brochas',56000)">
+Agregar al carrito
+</button>
+
+</div>
+<div class="producto">
+
+<img src="fijador1.jpeg" alt="fijador rous">
+
+<h3>fijador rous</h3>
+
+<p>$15.000</p>
+
+<button onclick="agregarCarrito('fijador rous',15000)">
+Agregar al carrito
+</button>
+</div>
+<div class="producto">
+
+<img src="gloss1.jpeg" alt="gloss two">
+
+<h3>gloss twos</h3>
+
+<p>$16.000</p>
+
+<button onclick="agregarCarrito('gloss two',16000)">
+Agregar al carrito
+</button>
+
+</div>
+
+<div class="producto">
+
+<img src="pestaina1.jpg" alt="pestañina">
+
+<h3>pestañina</h3>
+
+<p>$18.000</p>
+
+<button onclick="agregarCarrito('pestañina',18000)">
+Agregar al carrito
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CARRITO -->
+
+<section id="carrito">
+<h2>Tu Carrito</h2>
+
+<ul id="listaCarrito"></ul>
+
+<h3>
+Total:
+$
+<span id="total">0</span>
+</h3>
+
+<a href="pago.html">
+
+<button class="btn">
+
+Finalizar Compra
+
+</button>
+
+</a>
+
+</section>
+
+
+<!-- DETALLES DE PRODUCTOS -->
+
+<section id="detalles">
+
+<h2>Detalles de Nuestros Productos</h2>
+
+<div class="detalle-productos">
+
+<div class="detalle-card">
+
+<img src="labial.jpeg" alt="Detalle Labial">
+
+<h3>Labial Velvet</h3>
+
+</div>
+
+<div class="detalle-card">
+
+<img src="pestalina.jpeg" alt="Detalle Base">
+
+<h3>pestañina</h3>
+
+</div>
+
+<div class="detalle-card">
+
+<img src="paleta.jpeg" alt="Detalle Paleta">
+
+<h3>Paleta Sunset</h3>
+
+</div>
+
+<div class="detalle-card">
+
+<img src="brochas.jpeg"Detalle Brochas">
+
+<h3>Set de Brochas Premium</h3>
+
+</div>
+
+<div class="detalle-card">
+
+<img src="iluminador.jpeg" alt="Detalle Brochas">
+
+<h3>iluminador gloud</h3>
+
+</div>
+
+<div class="detalle-card">
+
+<img src="bronce.jpeg" alt="Detalle Brochas">
+
+<h3>bronce cool</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROMOCIONES -->
+
+<section id="promociones" class="promociones">
+
+<h2>Promoción Especial</h2>
+
+<div class="promo">
+
+<h3>20% OFF</h3>
+
+<p>
+En compras superiores a $100.000
+</p>
+
+</div>
+
+</section>
+
+<!-- OPINIONES -->
+
+<section id="opiniones">
+
+<h2>Opiniones de Clientes</h2>
+
+<div class="opiniones">
+
+<div class="opinion">
+
+⭐⭐⭐⭐⭐
+
+<p>
+Productos de excelente calidad.
+</p>
+
+</div>
+
+<div class="opinion">
+
+⭐⭐⭐⭐⭐
+
+<p>
+Atención increíble y personalizada.
+</p>
+
+</div>
+
+<div class="opinion">
+
+⭐⭐⭐⭐⭐
+
+<p>
+Mi tienda favorita de maquillaje.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto">
+
+<h2>Contáctanos</h2>
+
+<p>📍 Cali, Valle del Cauca, Colombia</p>
+
+<p>📞 +57 3181744658</p>
+
+<p>📧 cliente.lb@luminabeauty.com</p>
+
+<p> 📷 ig:lumina-beauty</p>
+<p> ❤️tiktok:lumina-beauty</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Lumina Beauty Studios
+| Todos los derechos reservados
+</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+<!-- VISOR DE IMÁGENES -->
+
+<div id="visorImagen" class="visor-imagen" onclick="cerrarImagen()">
+
+    <img id="imagenGrande" src="" alt="Imagen ampliada">
+
+</div>
+
+</body>
+
+</html>

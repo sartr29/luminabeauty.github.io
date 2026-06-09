@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Finalizar Compra</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<section class="checkout">
+
+<h1>Finalizar Compra</h1>
+
+<div class="checkout-container">
+
+<form class="checkout-form">
+
+<input
+type="text"
+placeholder="Nombre completo"
+required>
+
+<input
+type="tel"
+placeholder="Teléfono"
+required>
+
+<input
+type="email"
+placeholder="Correo electrónico"
+required>
+
+<input
+type="text"
+placeholder="Dirección"
+required>
+
+<input
+type="text"
+placeholder="Ciudad"
+required>
+
+<select required>
+
+<option value="">
+Método de pago
+</option>
+
+<option>
+Nequi
+</option>
+
+<option>
+Daviplata
+</option>
+
+<option>
+Transferencia Bancaria
+</option>
+
+<option>
+Contra Entrega
+</option>
+
+</select>
+
+<textarea
+placeholder="Notas adicionales">
+</textarea>
+
+<button
+type="submit"
+class="btn">
+
+Confirmar Pedido
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<script>
+
+document
+.querySelector("form")
+.addEventListener(
+"submit",
+function(e){
+
+e.preventDefault();
+
+alert(
+"✅ Pedido realizado correctamente"
+);
+
+}
+);
+
+</script>
+
+</body>
+
+</html>
